@@ -5,6 +5,8 @@ This project introduces a novel method for transforming static two-dimensional i
 This work has also been awarded first prize worldwide in the ”Illusion of the year” competition 2024 hosted
 yearly by the Neural Correlate Society. The posting can be found here: https://illusionoftheyear.com/cat/top-10-finalists/2024/.
 
+We published a research paper to explain the illusion and the methods to generate the effect in the Journal of Illusions https://journalofillusion.net/index.php/joi/article/view/13468
+
 ---
 
 ## Getting Started
@@ -33,4 +35,20 @@ Check out the video below to see the static spin illusion in action:
 [http://www.youtube.com/watch?v=SPNykV3BV8E](http://www.youtube.com/watch?v=SPNykV3BV8E)
 
 ---
+## Citation
+
+If you use this code in a scientific context, please cite our publication
+
+```bibtex
+@article{Qadir_Egger_2026,
+title={The static spin illusion},
+volume={6},
+url={https://journalofillusion.net/index.php/joi/article/view/13468},
+DOI={10.47691/joi.v6.13468},
+journal={Journal of Illusion},
+author={Qadir , Saleeta and Egger , Bernhard},
+year={2026},
+month={Nov.}
+}
+```
 
